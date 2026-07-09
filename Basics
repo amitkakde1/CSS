@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS </title>
+</head>
+<H1>CASCADING STYLE SHEET </H1>
+<style>
+    div  {
+        color: rgb(241, 29, 29);
+        background-color: black ;
+    }
+    span {
+        color: blue;
+    }
+
+    
+</style>
+
+<body>
+    <div> WE WILL START CSS WITH BASICS TODAY  </div>
+
+     <span> THIS IS IN SPAN</span> 
+
+
+     <footer>END</footer>
+</body>
+
+</html>
